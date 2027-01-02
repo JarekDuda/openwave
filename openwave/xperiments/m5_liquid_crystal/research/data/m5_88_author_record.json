@@ -1,0 +1,1199 @@
+{
+ "what": "M5.88, trials of the author before the plan was merged, integers 1 and 2 with the files pinned in the plan; not a registered run",
+ "trials": [
+  {
+   "seed": 31,
+   "words": {
+    "O": "MET",
+    "M": "MET",
+    "J": "MET",
+    "K": "MET"
+   },
+   "lines": [
+    {
+     "group": "O",
+     "what": "cells of 0.5: S: 3 lines below 0.9846 and no other",
+     "value": "0.85722 0.95646 0.97982",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S",
+     "value": "0.85722 (0.85927 +- 0.00400)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S",
+     "value": "0.95646 (0.95759 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S",
+     "value": "0.97982 (0.98023 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S in hydrogen's series 1/n^2: n from the binding",
+     "value": "1.02316 (1.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S stands: one phase in all shells, 0 changes of sign",
+     "value": "0, 0.001",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S in hydrogen's series 1/n^2: n from the binding",
+     "value": "2.01428 (2.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S stands: one phase in all shells, 1 changes of sign",
+     "value": "1, 0.004",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S in hydrogen's series 1/n^2: n from the binding",
+     "value": "3.01284 (3.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S stands: one phase in all shells, 2 changes of sign",
+     "value": "2, 0.004",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: P1/2: 2 lines below 0.9824 and no other",
+     "value": "0.94766 0.97712",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2P1/2",
+     "value": "0.94766 (0.94856 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3P1/2",
+     "value": "0.97712 (0.97752 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: P3/2: 2 lines below 0.9832 and no other",
+     "value": "0.95132 0.97813",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2P3/2",
+     "value": "0.95132 (0.95213 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3P3/2",
+     "value": "0.97813 (0.97851 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: S: 3 lines below 0.9850 and no other",
+     "value": "0.86112 0.95816 0.98066",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S",
+     "value": "0.86112 (0.86232 +- 0.00400)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S",
+     "value": "0.95816 (0.95876 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S",
+     "value": "0.98066 (0.98081 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S in hydrogen's series 1/n^2: n from the binding",
+     "value": "1.02391 (1.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S stands: one phase in all shells, 0 changes of sign",
+     "value": "0, 0.013",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S in hydrogen's series 1/n^2: n from the binding",
+     "value": "2.02350 (2.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S stands: one phase in all shells, 1 changes of sign",
+     "value": "1, 0.000",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S in hydrogen's series 1/n^2: n from the binding",
+     "value": "3.02860 (3.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S stands: one phase in all shells, 2 changes of sign",
+     "value": "2, 0.004",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: P1/2: 2 lines below 0.9830 and no other",
+     "value": "0.94979 0.97806",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2P1/2",
+     "value": "0.94979 (0.95028 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3P1/2",
+     "value": "0.97806 (0.97827 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: P3/2: 2 lines below 0.9838 and no other",
+     "value": "0.95323 0.97904",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2P3/2",
+     "value": "0.95323 (0.95368 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3P3/2",
+     "value": "0.97904 (0.97922 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 1S",
+     "value": "0.86804 (0.86736 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2S",
+     "value": "0.96116 (0.96067 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3S",
+     "value": "0.98214 (0.98176 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2P1/2",
+     "value": "0.95359 (0.95303 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3P1/2",
+     "value": "0.97973 (0.97947 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2P3/2",
+     "value": "0.95662 (0.95616 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3P3/2",
+     "value": "0.98065 (0.98034 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4: no current at the start",
+     "value": "0.00000 (0.00000 +- 0.00001)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4: the same early and late",
+     "value": "0.00116 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4: along the spin and not across",
+     "value": "0.9492 along, 0.0000 across",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4: field of the current at three points 20 away, against a dipole",
+     "value": "0.01539 (0.00000 +- 0.03000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 6: no current at the start",
+     "value": "0.00000 (0.00000 +- 0.00001)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 6: the same early and late",
+     "value": "-0.00035 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 6: along the spin and not across",
+     "value": "0.9768 along, 0.0000 across",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 6: field of the current at three points 30 away, against a dipole",
+     "value": "0.00621 (0.00000 +- 0.03000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4, spin tilted: no current at the start",
+     "value": "0.00000 (0.00000 +- 0.00001)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4, spin tilted: the same early and late",
+     "value": "0.00116 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4, spin tilted: along the spin and not across",
+     "value": "0.9492 along, 0.0000 across",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4, spin tilted: field of the current at three points 20 away, against a dipole",
+     "value": "0.01539 (0.00000 +- 0.03000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "g/2 from what the paths sweep, for a charge spread over all space",
+     "value": "0.99891 (1.00000 +- 0.01000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "field 0.04: the two senses of the field turn it alike, backwards",
+     "value": "-0.00000 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "field 0.04: rate of the turn over that of g = 2",
+     "value": "0.96991 (0.96880 +- 0.01000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "field 0.02: the two senses of the field turn it alike, backwards",
+     "value": "-0.00000 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "field 0.02: rate of the turn over that of g = 2",
+     "value": "0.98456 (0.98440 +- 0.01000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "g/2 from that rate, for a field of no strength",
+     "value": "0.99920 (1.00000 +- 0.00500)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04: the two copies turn past each other by more than 360 degrees",
+     "value": "370.2",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04: their overlap at 360 degrees",
+     "value": "-0.97806 (-0.98000 +- 0.02300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04: at 180 degrees",
+     "value": "0.00543 (0.00000 +- 0.02300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04: the overlap is the cosine of half the angle times",
+     "value": "0.98108 (0.98000 +- 0.00500)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04:    and its largest distance from that",
+     "value": "0.01892 (0.00000 +- 0.02300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04:    and the part of it that is not real",
+     "value": "0.00000 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02: the two copies turn past each other by more than 360 degrees",
+     "value": "376.0",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02: their overlap at 360 degrees",
+     "value": "-0.98349 (-0.99000 +- 0.01300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02: at 180 degrees",
+     "value": "-0.00057 (0.00000 +- 0.01300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02: the overlap is the cosine of half the angle times",
+     "value": "0.99014 (0.99000 +- 0.00500)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02:    and its largest distance from that",
+     "value": "0.00986 (0.00000 +- 0.01300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02:    and the part of it that is not real",
+     "value": "0.00000 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "for a field of no strength the cosine of half the angle times",
+     "value": "0.99921 (1.00000 +- 0.00500)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what is left beside the charge of the start at the end",
+     "value": "0.00015 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what the paths sweep, over that of g = 2",
+     "value": "-0.00000 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what is left in the box of a charge at rest",
+     "value": "0.02588 (0.00000 +- 0.05000)",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "words": {
+    "O": "MET",
+    "M": "MET",
+    "J": "MET",
+    "K": "MET"
+   },
+   "lines": [
+    {
+     "group": "O",
+     "what": "cells of 0.5: S: 3 lines below 0.9851 and no other",
+     "value": "0.86036 0.95790 0.98059",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S",
+     "value": "0.86036 (0.86244 +- 0.00400)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S",
+     "value": "0.95790 (0.95901 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S",
+     "value": "0.98059 (0.98096 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S in hydrogen's series 1/n^2: n from the binding",
+     "value": "1.01458 (1.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S stands: one phase in all shells, 0 changes of sign",
+     "value": "0, 0.001",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S in hydrogen's series 1/n^2: n from the binding",
+     "value": "2.00521 (2.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S stands: one phase in all shells, 1 changes of sign",
+     "value": "1, 0.006",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S in hydrogen's series 1/n^2: n from the binding",
+     "value": "3.00579 (3.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S stands: one phase in all shells, 2 changes of sign",
+     "value": "2, 0.006",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: P1/2: 2 lines below 0.9832 and no other",
+     "value": "0.94995 0.97812",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2P1/2",
+     "value": "0.94995 (0.95080 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3P1/2",
+     "value": "0.97812 (0.97851 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: P3/2: 2 lines below 0.9839 and no other",
+     "value": "0.95332 0.97910",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2P3/2",
+     "value": "0.95332 (0.95418 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3P3/2",
+     "value": "0.97910 (0.97945 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: S: 3 lines below 0.9856 and no other",
+     "value": "0.86428 0.95956 0.98140",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S",
+     "value": "0.86428 (0.86550 +- 0.00400)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S",
+     "value": "0.95956 (0.96015 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S",
+     "value": "0.98140 (0.98153 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S in hydrogen's series 1/n^2: n from the binding",
+     "value": "1.01572 (1.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S stands: one phase in all shells, 0 changes of sign",
+     "value": "0, 0.028",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S in hydrogen's series 1/n^2: n from the binding",
+     "value": "2.01506 (2.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S stands: one phase in all shells, 1 changes of sign",
+     "value": "1, 0.001",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S in hydrogen's series 1/n^2: n from the binding",
+     "value": "3.02180 (3.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S stands: one phase in all shells, 2 changes of sign",
+     "value": "2, 0.001",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: P1/2: 2 lines below 0.9838 and no other",
+     "value": "0.95200 0.97905",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2P1/2",
+     "value": "0.95200 (0.95245 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3P1/2",
+     "value": "0.97905 (0.97923 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: P3/2: 2 lines below 0.9845 and no other",
+     "value": "0.95521 0.97996",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2P3/2",
+     "value": "0.95521 (0.95567 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3P3/2",
+     "value": "0.97996 (0.98012 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 1S",
+     "value": "0.87123 (0.87053 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2S",
+     "value": "0.96252 (0.96201 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3S",
+     "value": "0.98283 (0.98244 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2P1/2",
+     "value": "0.95564 (0.95510 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3P1/2",
+     "value": "0.98069 (0.98038 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2P3/2",
+     "value": "0.95857 (0.95806 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3P3/2",
+     "value": "0.98147 (0.98121 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4: no current at the start",
+     "value": "0.00000 (0.00000 +- 0.00001)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4: the same early and late",
+     "value": "0.00116 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4: along the spin and not across",
+     "value": "0.9492 along, 0.0000 across",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4: field of the current at three points 20 away, against a dipole",
+     "value": "0.01539 (0.00000 +- 0.03000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 6: no current at the start",
+     "value": "0.00000 (0.00000 +- 0.00001)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 6: the same early and late",
+     "value": "-0.00035 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 6: along the spin and not across",
+     "value": "0.9768 along, 0.0000 across",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 6: field of the current at three points 30 away, against a dipole",
+     "value": "0.00621 (0.00000 +- 0.03000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4, spin tilted: no current at the start",
+     "value": "0.00000 (0.00000 +- 0.00001)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4, spin tilted: the same early and late",
+     "value": "0.00116 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4, spin tilted: along the spin and not across",
+     "value": "0.9492 along, 0.0000 across",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "width 4, spin tilted: field of the current at three points 20 away, against a dipole",
+     "value": "0.01539 (0.00000 +- 0.03000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "g/2 from what the paths sweep, for a charge spread over all space",
+     "value": "0.99891 (1.00000 +- 0.01000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "field 0.04: the two senses of the field turn it alike, backwards",
+     "value": "-0.00000 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "field 0.04: rate of the turn over that of g = 2",
+     "value": "0.96991 (0.96880 +- 0.01000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "field 0.02: the two senses of the field turn it alike, backwards",
+     "value": "-0.00000 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "field 0.02: rate of the turn over that of g = 2",
+     "value": "0.98456 (0.98440 +- 0.01000)",
+     "ok": true
+    },
+    {
+     "group": "M",
+     "what": "g/2 from that rate, for a field of no strength",
+     "value": "0.99920 (1.00000 +- 0.00500)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04: the two copies turn past each other by more than 360 degrees",
+     "value": "370.2",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04: their overlap at 360 degrees",
+     "value": "-0.97806 (-0.98000 +- 0.02300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04: at 180 degrees",
+     "value": "0.00543 (0.00000 +- 0.02300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04: the overlap is the cosine of half the angle times",
+     "value": "0.98108 (0.98000 +- 0.00500)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04:    and its largest distance from that",
+     "value": "0.01892 (0.00000 +- 0.02300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.04:    and the part of it that is not real",
+     "value": "0.00000 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02: the two copies turn past each other by more than 360 degrees",
+     "value": "376.0",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02: their overlap at 360 degrees",
+     "value": "-0.98349 (-0.99000 +- 0.01300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02: at 180 degrees",
+     "value": "-0.00057 (0.00000 +- 0.01300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02: the overlap is the cosine of half the angle times",
+     "value": "0.99014 (0.99000 +- 0.00500)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02:    and its largest distance from that",
+     "value": "0.00986 (0.00000 +- 0.01300)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "field 0.02:    and the part of it that is not real",
+     "value": "0.00000 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "J",
+     "what": "for a field of no strength the cosine of half the angle times",
+     "value": "0.99921 (1.00000 +- 0.00500)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what is left beside the charge of the start at the end",
+     "value": "0.00014 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what the paths sweep, over that of g = 2",
+     "value": "-0.00000 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what is left in the box of a charge at rest",
+     "value": "0.02588 (0.00000 +- 0.05000)",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "words": {
+    "O": "MET",
+    "M": "NOT RUN",
+    "J": "NOT RUN",
+    "K": "MET"
+   },
+   "lines": [
+    {
+     "group": "O",
+     "what": "cells of 0.5: S: 3 lines below 0.9847 and no other",
+     "value": "0.85878 0.95689 0.98001",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S",
+     "value": "0.85878 (0.86076 +- 0.00400)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S",
+     "value": "0.95689 (0.95798 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S",
+     "value": "0.98001 (0.98040 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S in hydrogen's series 1/n^2: n from the binding",
+     "value": "1.02671 (1.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 1S stands: one phase in all shells, 0 changes of sign",
+     "value": "0, 0.001",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S in hydrogen's series 1/n^2: n from the binding",
+     "value": "2.01808 (2.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2S stands: one phase in all shells, 1 changes of sign",
+     "value": "1, 0.003",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S in hydrogen's series 1/n^2: n from the binding",
+     "value": "3.01741 (3.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3S stands: one phase in all shells, 2 changes of sign",
+     "value": "2, 0.005",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: P1/2: 2 lines below 0.9826 and no other",
+     "value": "0.94811 0.97729",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2P1/2",
+     "value": "0.94811 (0.94898 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3P1/2",
+     "value": "0.97729 (0.97770 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: P3/2: 2 lines below 0.9833 and no other",
+     "value": "0.95156 0.97831",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 2P3/2",
+     "value": "0.95156 (0.95248 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.5: 3P3/2",
+     "value": "0.97831 (0.97867 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: S: 3 lines below 0.9851 and no other",
+     "value": "0.86261 0.95855 0.98083",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S",
+     "value": "0.86261 (0.86377 +- 0.00400)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S",
+     "value": "0.95855 (0.95914 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S",
+     "value": "0.98083 (0.98098 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S in hydrogen's series 1/n^2: n from the binding",
+     "value": "1.02733 (1.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 1S stands: one phase in all shells, 0 changes of sign",
+     "value": "0, 0.009",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S in hydrogen's series 1/n^2: n from the binding",
+     "value": "2.02686 (2.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2S stands: one phase in all shells, 1 changes of sign",
+     "value": "1, 0.000",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S in hydrogen's series 1/n^2: n from the binding",
+     "value": "3.03221 (3.00000 +- 0.05000)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3S stands: one phase in all shells, 2 changes of sign",
+     "value": "2, 0.004",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: P1/2: 2 lines below 0.9832 and no other",
+     "value": "0.95021 0.97825",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2P1/2",
+     "value": "0.95021 (0.95068 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3P1/2",
+     "value": "0.97825 (0.97844 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: P3/2: 2 lines below 0.9839 and no other",
+     "value": "0.95357 0.97921",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 2P3/2",
+     "value": "0.95357 (0.95401 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of 0.4: 3P3/2",
+     "value": "0.97921 (0.97937 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 1S",
+     "value": "0.86943 (0.86873 +- 0.00200)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2S",
+     "value": "0.96150 (0.96102 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3S",
+     "value": "0.98228 (0.98191 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2P1/2",
+     "value": "0.95394 (0.95341 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3P1/2",
+     "value": "0.97994 (0.97963 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 2P3/2",
+     "value": "0.95716 (0.95648 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "O",
+     "what": "cells of no size, against Dirac's equation: 3P3/2",
+     "value": "0.98082 (0.98049 +- 0.00080)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what is left beside the charge of the start at the end",
+     "value": "0.00015 (0.00000 +- 0.00100)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what the paths sweep, over that of g = 2",
+     "value": "-0.00000 (0.00000 +- 0.02000)",
+     "ok": true
+    },
+    {
+     "group": "K",
+     "what": "what is left in the box of a charge at rest",
+     "value": "0.02588 (0.00000 +- 0.05000)",
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "mutate_programs": [
+  "clean: 17 lines, 0 outside",
+  "noticed  the clock runs backwards: three steps in C against the same with matrices; speed of a slow packet; area swept",
+  "noticed  light's phase counts one and a half times: three steps in C against the same with matrices",
+  "noticed  the order of the axes does not alternate: three steps in C against the same with matrices",
+  "noticed  a half turn the wrong way for steps along y: three steps in C against the same with matrices; area swept",
+  "noticed  no half turn in steps along x: three steps in C against the same with matrices; nothing is lost away from the walls; speed of a slow packet; area swept; growth of r^2 over (ct)^2",
+  "noticed  a wrong sign in the area: area swept",
+  "noticed  the field's phase has the same sign both ways: three steps in C against the same with matrices; nothing is lost away from the walls",
+  "noticed  the kinds of waves are mixed: each kind of wave is seen in its own shells",
+  "noticed  a wave that turns the other way: each kind of wave is seen in its own shells",
+  "noticed  half of the norm: nothing is lost away from the walls",
+  "noticed  a charge of another size: the charge at rest",
+  "noticed  a tenth too much charge: the charge at rest",
+  "noticed  twice the field: the phase round every face is the field through it",
+  "noticed  a wrong inertia: free wave on cells of 0.5; free wave on cells of 0.4",
+  "noticed  lines mirrored in the band: four lines put into a signal come out",
+  "noticed  twice the magnetic field: field of a ring of current far away",
+  "noticed  the area in other units: area swept",
+  "noticed  a start with a current: area swept",
+  "noticed  the wrong spin of a level: seven levels of a point charge against Sommerfeld's formula",
+  "noticed  Dirac's equation with a smaller charge: a spread charge",
+  "noticed  the changes of sign are counted wrongly: a wave with one change of sign",
+  "noticed  a wrong common phase: a wave with one change of sign",
+  "noticed  a wave without a phase: a wave with one change of sign; a wave that runs outwards has not one phase",
+  "noticed  the integer draws nothing: the integer draws the charge and the starts",
+  "24 of 24 places noticed; lines that never turned red: none"
+ ],
+ "mutate_reader": [
+  "as made: 73 lines, 0 outside",
+  "73 of 73 lines turned red; never: none",
+  "104 of 104 records that are not whole were refused"
+ ]
+}
